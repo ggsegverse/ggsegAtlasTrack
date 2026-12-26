@@ -232,22 +232,23 @@ atlastrack <- atlastrack |>
   atlas_view_remove_small(
     min_area = 20,
     scope = "piece",
-    exclude = "^cortex"
+    exclude = ggseg.formats::context()
   ) |>
+  # ggseg.extra#126 took `keep` off atlas_smooth(): reducing vertices is
+  # atlas_simplify()'s job. The reductions run first so the smoothing acts on
+  # the vertices that survive rather than being undone by a later reduction.
+  atlas_simplify(keep = 0.4, labels = ggseg.formats::context()) |>
+  atlas_simplify(keep = 0.2, exclude = ggseg.formats::context()) |>
   atlas_smooth(
-    keep = 1,
     smoothness = 0.8,
     method = "close",
-    exclude = "^cortex"
+    exclude = ggseg.formats::context()
   ) |>
   atlas_smooth(
-    keep = 1,
     smoothness = 0.6,
     method = "ksmooth",
-    labels = "^cortex"
-  ) |>
-  atlas_smooth(keep = 0.4, labels = "^cortex") |>
-  atlas_smooth(keep = 0.2, exclude = "^cortex")
+    labels = ggseg.formats::context()
+  )
 
 # ── Choose which tracts each view draws ──────────────────────────────────
 # Every tract has geometry in most views, which leaves each panel cluttered
@@ -265,7 +266,7 @@ lateral_families <- c("SCS", "pSCS", "fSCS", "IFSFC")
 
 view_names <- slice_mm$name
 tract_geom <- ggseg.formats:::polygons_unnest(atlas_polygons(atlastrack))
-tract_geom <- tract_geom[tract_geom$label %in% atlastrack$core$label, ]
+tract_geom <- tract_geom[tract_geom$label %in% ggseg.formats::atlas_labels(atlastrack), ]
 areas <- ggseg.formats:::polygon_geometry_areas(tract_geom)
 
 area_by_view <- tapply(areas$area, list(areas$label, areas$view), sum)
@@ -330,7 +331,7 @@ cli::cli_alert_info(
   "Tracts drawn per view: {paste(view_names, colSums(keep), sep = '=', collapse = ', ')}"
 )
 
-cli::cli_alert_success("atlastrack: {nrow(atlastrack$core)} tracts")
+cli::cli_alert_success("atlastrack: {length(ggseg.formats::atlas_labels(atlastrack))} tracts")
 print(atlastrack)
 
 # ── Save ─────────────────────────────────────────────────────────────────
