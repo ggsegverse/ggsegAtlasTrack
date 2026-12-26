@@ -1,5 +1,5 @@
-# transform file data-raw/registration/atlastrack2fsaverage_t1.lta
-# created by athanasm on Sat Aug 15 16:46:31 2026
+# transform file /Users/athanasm/workspace/ggseg/atlases/ggsegAtlasTrack/data-raw/registration/atlastrack2fsaverage_t1.lta
+# created by athanasm on Sat Oct 17 12:19:26 2026
 
 type      = 1 # LINEAR_RAS_TO_RAS
 nxforms   = 1
@@ -12,7 +12,7 @@ sigma     = 10000.0000
 0.000000000000000e+00 0.000000000000000e+00 0.000000000000000e+00 1.000000000000000e+00 
 src volume info
 valid = 1  # volume info valid
-filename = data-raw/source/AtlasTrack_T1_brain.mgz
+filename = /Users/athanasm/workspace/ggseg/atlases/ggsegAtlasTrack/data-raw/source/AtlasTrack_T1_brain.mgz
 volume = 256 256 256
 voxelsize = 1.000000000000000e+00 1.000000000000000e+00 1.000000000000000e+00
 xras   = 0.000000000000000e+00 0.000000000000000e+00 -1.000000000000000e+00

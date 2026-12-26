@@ -1,3 +1,10 @@
+# ggsegAtlasTrack 3.0.0
+
+* `atlastrack` is rebuilt with the current ggseg.extra pipeline as an S7
+  `ggseg_atlas`; `region` follows the label/region/display contract and
+  `display` keeps the source spelling. The build script reads the atlas
+  through the ggseg.formats accessors. Requires ggseg.formats >= 0.0.4.9073.
+
 # ggsegAtlasTrack 2.0.0
 
 - `atlastrack` is rebuilt as a registered, anatomically-contextualised atlas,
