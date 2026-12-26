@@ -20,12 +20,12 @@ describe("atlastrack atlas structure", {
   })
 
   it("has atlas name and type", {
-    expect_true(nchar(ggseg.formats::atlas_name(atlastrack())) > 0)
+    expect_gt(nchar(ggseg.formats::atlas_name(atlastrack())), 0)
     expect_identical(ggseg.formats::atlas_type(atlastrack()), "tract")
   })
 
   it("has non-empty core", {
-    expect_true(nrow(ggseg.formats::atlas_core(atlastrack())) > 0)
+    expect_gt(nrow(ggseg.formats::atlas_core(atlastrack())), 0)
   })
 })
 
