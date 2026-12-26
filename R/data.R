@@ -12,7 +12,6 @@
 #'   \doi{10.1016/j.neuroimage.2019.116091}
 #'
 #' @return A [ggseg.formats::ggseg_atlas] object.
-#' @import ggseg.formats
 #' @export
 #' @examples
 #' atlastrack()

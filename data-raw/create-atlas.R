@@ -266,7 +266,9 @@ lateral_families <- c("SCS", "pSCS", "fSCS", "IFSFC")
 
 view_names <- slice_mm$name
 tract_geom <- ggseg.formats:::polygons_unnest(atlas_polygons(atlastrack))
-tract_geom <- tract_geom[tract_geom$label %in% ggseg.formats::atlas_labels(atlastrack), ]
+tract_geom <- tract_geom[
+  tract_geom$label %in% ggseg.formats::atlas_labels(atlastrack),
+]
 areas <- ggseg.formats:::polygon_geometry_areas(tract_geom)
 
 area_by_view <- tapply(areas$area, list(areas$label, areas$view), sum)
@@ -331,7 +333,9 @@ cli::cli_alert_info(
   "Tracts drawn per view: {paste(view_names, colSums(keep), sep = '=', collapse = ', ')}"
 )
 
-cli::cli_alert_success("atlastrack: {length(ggseg.formats::atlas_labels(atlastrack))} tracts")
+cli::cli_alert_success(
+  "atlastrack: {length(ggseg.formats::atlas_labels(atlastrack))} tracts"
+)
 print(atlastrack)
 
 # ── Save ─────────────────────────────────────────────────────────────────
