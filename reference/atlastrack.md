@@ -29,24 +29,24 @@ atlastrack()
 #> 
 #> ── atlastrack ggseg atlas ──────────────────────────────────────────────────────
 #> Type: tract
-#> Regions: 34
+#> Regions: 18
 #> Hemispheres: right, left, midline
-#> Views: coronal, inferior_axial, mid_axial, sagittal, superior_axial
+#> Views: superior_axial, mid_axial, inferior_axial, coronal, sagittal
 #> Palette: ✔
 #> Rendering: ✔ ggseg
 #> ✔ ggseg3d (centerlines)
 #> ────────────────────────────────────────────────────────────────────────────────
-#>     hemi region label
-#> 1  right   r fx  R_Fx
-#> 2   left   l fx  L_Fx
-#> 3  right  r cgc R_CgC
-#> 4   left  l cgc L_CgC
-#> 5  right  r cgh R_CgH
-#> 6   left  l cgh L_CgH
-#> 7  right  r cst R_CST
-#> 8   left  l cst L_CST
-#> 9  right  r atr R_ATR
-#> 10  left  l atr L_ATR
+#>     hemi region label display
+#> 1  right     fx  R_Fx      Fx
+#> 2   left     fx  L_Fx      Fx
+#> 3  right    cgc R_CgC     CgC
+#> 4   left    cgc L_CgC     CgC
+#> 5  right    cgh R_CgH     CgH
+#> 6   left    cgh L_CgH     CgH
+#> 7  right    cst R_CST     CST
+#> 8   left    cst L_CST     CST
+#> 9  right    atr R_ATR     ATR
+#> 10  left    atr L_ATR     ATR
 #> ... with 24 more rows
 
 library(ggseg.formats)
