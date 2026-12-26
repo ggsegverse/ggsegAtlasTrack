@@ -1,5 +1,9 @@
 # Changelog
 
+## ggsegAtlasTrack 3.0.1
+
+- The package describes itself as part of the ggsegverse
+
 ## ggsegAtlasTrack 3.0.0
 
 - `atlastrack` is rebuilt with the current ggseg.extra pipeline as an S7
