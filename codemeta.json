@@ -126,7 +126,7 @@
     },
     "SystemRequirements": null
   },
-  "fileSize": "538.263KB",
+  "fileSize": "538.406KB",
   "releaseNotes": "https://github.com/ggsegverse/ggsegAtlasTrack/blob/main/NEWS.md",
   "readme": "https://github.com/ggsegverse/ggsegAtlasTrack/blob/main/README.md",
   "contIntegration": "https://github.com/ggsegverse/ggsegAtlasTrack/actions/workflows/R-CMD-check.yaml"
