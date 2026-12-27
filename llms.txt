@@ -1,7 +1,7 @@
 # ggsegAtlasTrack
 
-AtlasTrack probabilistic white matter fiber tract atlas for the ggseg
-ecosystem.
+AtlasTrack probabilistic white matter fiber tract atlas for the
+ggsegverse.
 
 ## Installation
 
