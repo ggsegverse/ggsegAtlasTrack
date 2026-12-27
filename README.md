@@ -10,8 +10,8 @@
 [![r-universe](https://ggseg.r-universe.dev/badges/ggsegAtlasTrack.png)](https://ggseg.r-universe.dev/ggsegAtlasTrack)
 <!-- badges: end -->
 
-AtlasTrack probabilistic white matter fiber tract atlas for the ggseg
-ecosystem.
+AtlasTrack probabilistic white matter fiber tract atlas for the
+ggsegverse.
 
 ## Installation
 
