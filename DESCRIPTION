@@ -1,6 +1,6 @@
 Package: ggsegAtlasTrack
-Title: AtlasTrack Fiber Tract Atlas for the 'ggseg' Ecosystem
-Version: 3.0.1
+Title: AtlasTrack Fiber Tract Atlas for the 'ggsegverse' Ecosystem
+Version: 3.0.2
 Authors@R: c(person("Athanasia Mo", "Mowinckel",
                     email = "a.m.mowinckel@psykologi.uio.no",
                     role = c("aut", "cre"),
@@ -10,7 +10,7 @@ Authors@R: c(person("Athanasia Mo", "Mowinckel",
                     role = c("aut"),
                     comment = c(ORCID = "0000-0001-9997-9156")))
 Description: AtlasTrack probabilistic white matter fiber tract atlas for the
-    'ggseg' ecosystem. Provides 'ggseg_atlas' objects for DTI fiber tract
+    'ggsegverse' ecosystem. Provides 'ggseg_atlas' objects for DTI fiber tract
     visualization, commonly used with ABCD study data.
 License: MIT + file LICENSE
 Encoding: UTF-8
