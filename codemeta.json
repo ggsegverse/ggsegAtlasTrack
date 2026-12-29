@@ -4,6 +4,7 @@
   "identifier": "ggsegAtlasTrack",
   "description": "AtlasTrack probabilistic white matter fiber tract atlas for the 'ggseg' ecosystem. Provides 'ggseg_atlas' objects for DTI fiber tract visualization, commonly used with ABCD study data.",
   "name": "ggsegAtlasTrack: AtlasTrack Fiber Tract Atlas for the 'ggseg' Ecosystem",
+  "relatedLink": "https://ggsegverse.github.io/ggsegAtlasTrack/",
   "codeRepository": "https://github.com/ggsegverse/ggsegAtlasTrack",
   "issueTracker": "https://github.com/ggsegverse/ggsegAtlasTrack/issues",
   "license": "https://spdx.org/licenses/MIT",
@@ -126,7 +127,7 @@
     },
     "SystemRequirements": null
   },
-  "fileSize": "538.406KB",
+  "fileSize": "489.442KB",
   "releaseNotes": "https://github.com/ggsegverse/ggsegAtlasTrack/blob/main/NEWS.md",
   "readme": "https://github.com/ggsegverse/ggsegAtlasTrack/blob/main/README.md",
   "contIntegration": "https://github.com/ggsegverse/ggsegAtlasTrack/actions/workflows/R-CMD-check.yaml"

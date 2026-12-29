@@ -28,7 +28,7 @@ Remotes:
     ggsegverse/ggseg,
     ggsegverse/ggseg.formats,
     ggsegverse/ggseg3d
-URL: https://github.com/ggsegverse/ggsegAtlasTrack
+URL: https://ggsegverse.github.io/ggsegAtlasTrack/, https://github.com/ggsegverse/ggsegAtlasTrack
 BugReports: https://github.com/ggsegverse/ggsegAtlasTrack/issues
 Roxygen: list(markdown = TRUE)
 Config/testthat/edition: 3
