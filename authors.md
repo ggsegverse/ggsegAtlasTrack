@@ -14,13 +14,13 @@ Source:
 [`DESCRIPTION`](https://github.com/ggsegverse/ggsegAtlasTrack/blob/main/DESCRIPTION)
 
 Mowinckel A, Vidal-Pineiro D (2026). *ggsegAtlasTrack: AtlasTrack Fiber
-Tract Atlas for the 'ggseg' Ecosystem*. R package version 3.0.1,
+Tract Atlas for the 'ggsegverse' Ecosystem*. R package version 3.0.2,
 <https://ggsegverse.github.io/ggsegAtlasTrack/>.
 
     @Manual{,
-      title = {ggsegAtlasTrack: AtlasTrack Fiber Tract Atlas for the 'ggseg' Ecosystem},
+      title = {ggsegAtlasTrack: AtlasTrack Fiber Tract Atlas for the 'ggsegverse' Ecosystem},
       author = {Athanasia Mo Mowinckel and Didac Vidal-Pineiro},
       year = {2026},
-      note = {R package version 3.0.1},
+      note = {R package version 3.0.2},
       url = {https://ggsegverse.github.io/ggsegAtlasTrack/},
     }
