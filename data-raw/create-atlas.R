@@ -237,7 +237,7 @@ atlastrack <- atlastrack |>
   # ggseg.extra#126 took `keep` off atlas_smooth(): reducing vertices is
   # atlas_simplify()'s job. The reductions run first so the smoothing acts on
   # the vertices that survive rather than being undone by a later reduction.
-  atlas_simplify(keep = 0.4, labels = ggseg.formats::context()) |>
+  atlas_simplify(keep = 0.4, pattern = ggseg.formats::context()) |>
   atlas_simplify(keep = 0.2, exclude = ggseg.formats::context()) |>
   atlas_smooth(
     smoothness = 0.8,
@@ -247,7 +247,7 @@ atlastrack <- atlastrack |>
   atlas_smooth(
     smoothness = 0.6,
     method = "ksmooth",
-    labels = ggseg.formats::context()
+    pattern = ggseg.formats::context()
   )
 
 # ── Choose which tracts each view draws ──────────────────────────────────
